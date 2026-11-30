@@ -357,7 +357,7 @@ const translations = {
     'cv.eduText3': 'French Baccalaureate in Computer Systems.',
 
     'cv.downloadTitle': 'Download my CV',
-    'cv.downloadText': 'Add your latest CV as a PDF to make it available here.',
+   // 'cv.downloadText': 'Add your latest CV as a PDF to make it available here.',
     'cv.downloadButton': 'Download PDF ↗',
 
 
