@@ -80,7 +80,7 @@ const translations = {
     'skills.cloudDesc': 'Cloud ecosystems explored during training and projects.',
     'skills.support': 'User support',
     'skills.supportDesc': 'Day-to-day support and troubleshooting.',
-    'skills.hardware': 'Hardware & deployment',
+    'skills.hardware': 'Hardware',
     'skills.hardwareDesc': 'Workstation lifecycle and technical operations.',
     'skills.note':
       'This list reflects technologies and practices that I have used, studied or explored. It is not a certification list.',
@@ -143,14 +143,13 @@ const translations = {
 
     'cv.WescoExpListHeader1Text3': 'User guidance and advice.',
 
-    'cv.WescoExpListHeader2Text':
-      'Password reset and connection assistance.',
+    'cv.WescoExpListHeader2Text': 'Password reset and connection assistance.',
 
     'cv.WescoExpListHeader3Text1': 'Analysis and diagnosis of hardware and software incidents.',
 
     'cv.WescoExpListHeader3Text2': 'On-site assistance and troubleshooting.',
 
-    'cv.WescoExpListHeader3Text3': "Follow-up of incidents until their resolution.",
+    'cv.WescoExpListHeader3Text3': 'Follow-up of incidents until their resolution.',
 
     'cv.WescoExpListHeader4Text1': 'Preparation and configuration of workstations.',
 
@@ -164,15 +163,17 @@ const translations = {
 
     'cv.WescoExpEnvironmment': 'Environments: Windows 10, Windows 11, Google Workspace, GLPI',
 
-    'cv.ISMEExpTitle1': 'IT Support Technician / Apprenticeship',
+    'cv.ISMEExpTitle1': 'IT Support and Administration Technician / Apprenticeship',
 
     'cv.ISMEExpSubtitle1': 'ISME Nantes: September 2024 → September 2025',
 
-    'cv.ISMEExpListHeader1':'Providing Level 1 / Level 2 technical support to users across multiple sites:',
+    'cv.ISMEExpListHeader1':
+      'Providing Level 1 / Level 2 technical support to users across multiple sites:',
 
-    'cv.ISMEExpListHeader2': "Administration of Windows and Windows Server environments:",
+    'cv.ISMEExpListHeader2': 'Administration of Windows and Windows Server environments:',
 
-    'cv.ISMEExpListHeader3':'User account management (Microsoft Exchange Online, Microsoft 365, Active Directory, GLPI):',
+    'cv.ISMEExpListHeader3':
+      'User account management (Microsoft Exchange Online, Microsoft 365, Active Directory, GLPI):',
 
     'cv.ISMEExpListHeader4': 'Configuration, deployment, repair, and maintenance of IT equipment:',
 
@@ -180,9 +181,11 @@ const translations = {
 
     'cv.ISMEExpListHeader6': 'Active Directory setup and configuration:',
 
-    'cv.ISMEExpListHeader7': 'Experience with various virtualization platforms (Oracle VirtualBox, VMware, Proxmox):',
+    'cv.ISMEExpListHeader7':
+      'Experience with various virtualization platforms (Oracle VirtualBox, VMware, Proxmox):',
 
-    'cv.ISMEExpListHeader1Text1': 'Providing Level 1 / Level 2 technical support to users across multiple sites.',
+    'cv.ISMEExpListHeader1Text1':
+      'Providing Level 1 / Level 2 technical support to users across multiple sites.',
 
     'cv.ISMEExpListHeader1Text2': 'Handling and resolving hardware and software incidents.',
 
@@ -190,17 +193,20 @@ const translations = {
 
     'cv.ISMEExpListHeader1Text4': 'User guidance and technical advice.',
 
-    'cv.ISMEExpListHeader1Text5': "Tracking service requests and incidents through to resolution.",
+    'cv.ISMEExpListHeader1Text5': 'Tracking service requests and incidents through to resolution.',
 
-    'cv.ISMEExpListHeader2Text1': 'Administration and maintenance of Windows and Windows Server environments.',
+    'cv.ISMEExpListHeader2Text1':
+      'Administration and maintenance of Windows and Windows Server environments.',
 
-    'cv.ISMEExpListHeader2Text2': "Management of user accounts, workstations, and access permissions.",
+    'cv.ISMEExpListHeader2Text2':
+      'Management of user accounts, workstations, and access permissions.',
 
     'cv.ISMEExpListHeader2Text3': 'Installation, configuration, and updating of operating systems.',
 
-    'cv.ISMEExpListHeader2Text4': 'Creation and configuration of network shares on Windows and Windows Server.',
+    'cv.ISMEExpListHeader2Text4':
+      'Creation and configuration of network shares on Windows and Windows Server.',
 
-    'cv.ISMEExpListHeader2Text5': "Management of access rights to folders and files.",
+    'cv.ISMEExpListHeader2Text5': 'Management of access rights to folders and files.',
 
     'cv.ISMEExpListHeader2Text6': 'Configuration of user and group permissions.',
 
@@ -208,9 +214,11 @@ const translations = {
 
     'cv.ISMEExpListHeader3Text1': 'Creation, modification, and removal of user accounts.',
 
-    'cv.ISMEExpListHeader3Text2': 'Management of rights, groups, and access via Active Directory and Microsoft 365.',
+    'cv.ISMEExpListHeader3Text2':
+      'Management of rights, groups, and access via Active Directory and Microsoft 365.',
 
-    'cv.ISMEExpListHeader3Text3': ' Administration des comptes et services Microsoft 365 / Exchange Online.',
+    'cv.ISMEExpListHeader3Text3':
+      ' Administration des comptes et services Microsoft 365 / Exchange Online.',
 
     'cv.ISMEExpListHeader3Text4': 'Management of users and requests via GLPI.',
 
@@ -230,7 +238,7 @@ const translations = {
 
     'cv.ISMEExpListHeader4Text7': 'Preventive and corrective maintenance of IT equipment.',
 
-    'cv.ISMEExpListHeader4Text8': "Assisting users with hardware configuration and operation.",
+    'cv.ISMEExpListHeader4Text8': 'Assisting users with hardware configuration and operation.',
 
     'cv.ISMEExpListHeader4Text9': 'Hardware and software incident management.',
 
@@ -246,13 +254,13 @@ const translations = {
 
     'cv.ISMEExpListHeader4Text15': 'Preparation of equipment for new users.',
 
-    'cv.ISMEExpListHeader4Text16':'Migration and data transfer during workstation replacement.',
+    'cv.ISMEExpListHeader4Text16': 'Migration and data transfer during workstation replacement.',
 
     'cv.ISMEExpListHeader4Text17': 'Troubleshooting and on-site or remote assistance.',
 
     'cv.ISMEExpListHeader5Text1': 'Writing and updating technical procedures.',
 
-    'cv.ISMEExpListHeader5Text2':"Creating user guides and support documentation.",
+    'cv.ISMEExpListHeader5Text2': 'Creating user guides and support documentation.',
 
     'cv.ISMEExpListHeader5Text3': 'Documenting maintenance and support procedures.',
 
@@ -260,33 +268,42 @@ const translations = {
 
     'cv.ISMEExpListHeader5Text5': 'Documenting incidents and implemented solutions.',
 
-    'cv.ISMEExpListHeader6Text1': "Active Directory installation and configuration.",
+    'cv.ISMEExpListHeader6Text1': 'Active Directory installation and configuration.',
 
-    'cv.ISMEExpListHeader6Text2': "Creating and managing user accounts, groups, and access permissions in Active Directory.",
+    'cv.ISMEExpListHeader6Text2':
+      'Creating and managing user accounts, groups, and access permissions in Active Directory.',
 
     'cv.ISMEExpListHeader6Text3': 'Creating and managing security policies and permissions.',
 
-    'cv.ISMEExpListHeader6Text4':'Joining workstations to the Active Directory domain.',
+    'cv.ISMEExpListHeader6Text4': 'Joining workstations to the Active Directory domain.',
 
-    'cv.ISMEExpListHeader7Text1': 'Virtual machine installation, configuration, management, cloning and removal.',
+    'cv.ISMEExpListHeader7Text1':
+      'Virtual machine installation, configuration, management, cloning and removal.',
 
-    'cv.ISMEExpListHeader7Text2':'Configuration of virtual machine resources: CPU, memory, storage, and networking.',
+    'cv.ISMEExpListHeader7Text2':
+      'Configuration of virtual machine resources: CPU, memory, storage, and networking.',
 
-    'cv.ISMEExpListHeader7Text3':'Management of snapshots and backups of virtual machines.',
+    'cv.ISMEExpListHeader7Text3': 'Management of snapshots and backups of virtual machines.',
 
-    'cv.ISMEExpListHeader7Text4':'Monitoring performance and optimizing virtual machines.',
+    'cv.ISMEExpListHeader7Text4': 'Monitoring performance and optimizing virtual machines.',
 
-    'cv.ISMEExpListHeader7Text5':"Administration of a three-node Proxmox cluster with Ceph distributed storage.",
+    'cv.ISMEExpListHeader7Text5':
+      'Administration of a three-node Proxmox cluster with Ceph distributed storage.',
 
-    'cv.ISMEExpListHeader7Text6':'Deployment and management of LXC containers and Debian/Alpine virtual machines.',
+    'cv.ISMEExpListHeader7Text6':
+      'Deployment and management of LXC containers and Debian/Alpine virtual machines.',
 
-    'cv.ISMEExpListHeader7Text7':'Creation of templates and automation of VM deployment with Cloud-Init.',
+    'cv.ISMEExpListHeader7Text7':
+      'Creation of templates and automation of VM deployment with Cloud-Init.',
 
-    'cv.ISMEExpListHeader7Text8':'Configuration of high availability (HA) and failover between nodes.',
+    'cv.ISMEExpListHeader7Text8':
+      'Configuration of high availability (HA) and failover between nodes.',
 
-    'cv.ISMEExpListHeader7Text9':"Configuration of an isolated VXLAN network to ensure communication between VMs.",
+    'cv.ISMEExpListHeader7Text9':
+      'Configuration of an isolated VXLAN network to ensure communication between VMs.',
 
-    'cv.ISMEExpEnvironmment': 'Environments: Windows 10, Windows 11, Windows Server, GLPI, Microsoft 365, Active Directory, Oracle VirtualBox, VMWare, Proxmox',
+    'cv.ISMEExpEnvironmment':
+      'Environments: Windows 10, Windows 11, Windows Server, GLPI, Microsoft 365, Active Directory, Oracle VirtualBox, VMWare, Proxmox',
 
     'cv.OuestTrailersExpTitle1': 'Warehouse Operative',
 
@@ -302,7 +319,8 @@ const translations = {
 
     'cv.OuestTrailersExpListHeader1Text4': 'Warehouse organization and inventory management.',
 
-    'cv.OuestTrailersExpListHeader1Text5': 'Conducting inventory counts and monitoring stock levels.',
+    'cv.OuestTrailersExpListHeader1Text5':
+      'Conducting inventory counts and monitoring stock levels.',
 
     'cv.OuestTrailersExpListHeader1Text6': 'Order picking, preparation, and shipment processing.',
 
@@ -310,22 +328,42 @@ const translations = {
 
     'cv.OuestTrailersExpListHeader1Text8': 'Identification and cataloging of parts.',
 
-    'cv.OuestTrailersExpListHeader1Text9': 'Monitoring stock levels and reporting replenishment needs.',
+    'cv.OuestTrailersExpListHeader1Text9':
+      'Monitoring stock levels and reporting replenishment needs.',
 
     'cv.OuestTrailersExpListHeader1Text10': 'Loading and unloading goods.',
 
-    'cv.OuestTrailersExpEnvironmment': 'Environments: Inventory management, logistics, warehouse operations, Windows.',
+    'cv.OuestTrailersExpEnvironmment':
+      'Environments: Inventory management, logistics, warehouse operations, Windows.',
 
-    'cv.eduTitle': 'Bachelor — Systems, Networks & Cloud',
-    'cv.eduText': 'Work-study programme with practical experience as a junior IT technician.',
-    'cv.eduDates': 'Add school name and dates',
+    'cv.eduTitle1': "Bachelor's Degree — Systems, Networks & Cloud",
+
+    'cv.eduTitle2': 'HND — IT & Networks',
+
+    'cv.eduTitle3': 'French Baccalaureate — Computer Systems',
+
+    'cv.eduSubtitle1': 'Sup de Vinci: October 2024 → June 2025',
+
+    'cv.eduSubtitle2': 'Saint Gab: September 2020 → July 2022',
+
+    'cv.eduSubtitle3': 'Saint Gab: September 2018 → July 2020',
+
+    'cv.eduText1':
+      'Work-study programme with practical experience as a junior IT project coordinator.',
+
+    'cv.eduText2':
+      'Further education programme with practical experience as a junior IT technician.',
+
+    'cv.eduText3': 'French Baccalaureate in Computer Systems.',
+
     'cv.downloadTitle': 'Download my CV',
     'cv.downloadText': 'Add your latest CV as a PDF to make it available here.',
     'cv.downloadButton': 'Download PDF ↗',
-    'cv.replace': 'Replace the placeholder file with your own PDF.',
-    'cv.noticeTitle': 'Before publishing',
-    'cv.noticeText':
-      'Complete employer names, dates, education details and add your PDF CV. Check that all information is accurate and that you are comfortable sharing it publicly.',
+
+
+    // 'cv.noticeTitle': 'Before publishing',
+    // 'cv.noticeText':
+    //   'Complete employer names, dates, education details and add your PDF CV. Check that all information is accurate and that you are comfortable sharing it publicly.',
 
     'contact.title': 'Let\'s start a <span class="gradient-text">conversation.</span>',
     'contact.subtitle': 'For professional opportunities, project discussions or simply to connect.',
@@ -512,7 +550,7 @@ const translations = {
     'skills.cloudDesc': 'Écosystèmes cloud étudiés en formation et dans des projets.',
     'skills.support': 'Support utilisateurs',
     'skills.supportDesc': 'Assistance quotidienne et diagnostic des incidents.',
-    'skills.hardware': 'Matériel & déploiement',
+    'skills.hardware': 'Matériel informatique',
     'skills.hardwareDesc': 'Cycle de vie des postes et opérations techniques.',
     'skills.note':
       "Cette liste regroupe les technologies et pratiques que j'avais utilisées, étudiées ou explorées. Elle ne constitue pas une liste de certifications.",
@@ -558,7 +596,7 @@ const translations = {
     'cv.profile':
       "Technicien support informatique junior avec une expérience dans l'assistance aux utilisateurs et les activités informatiques quotidiennes. Connaissances des environnements Windows, Microsoft 365, gestion des identités, virtualisation et plateformes cloud. Souhaite approfondir ses compétences en administration systèmes et réseaux.",
 
-    'cv.WescoExpTitle1': 'Assistant informatique',
+    'cv.WescoExpTitle1': 'Technicien support informatique',
 
     'cv.WescoExpSubtitle1': 'WESCO: Fevrier 2026 → Avril 2026',
 
@@ -602,7 +640,7 @@ const translations = {
 
     'cv.WescoExpEnvironmment': 'Environnements: Windows 10, Windows 11, Google Workspace, GLPI',
 
-    'cv.ISMEExpTitle1': 'Technicien support informatique en alternance',
+    'cv.ISMEExpTitle1': 'Technicien support et administration informatique en alternance',
 
     'cv.ISMEExpSubtitle1': 'ISME Nantes: Septembre 2024 → Septembre 2025',
 
@@ -726,7 +764,8 @@ const translations = {
     'cv.ISMEExpListHeader6Text4':
       'Intégration des postes de travail dans le domaine Active Directory.',
 
-    'cv.ISMEExpListHeader7Text1': 'Installation, configuration, gestion, clonage et suppression de machines virtuelles.',
+    'cv.ISMEExpListHeader7Text1':
+      'Installation, configuration, gestion, clonage et suppression de machines virtuelles.',
 
     'cv.ISMEExpListHeader7Text2':
       'Configuration des ressources : CPU, mémoire, stockage et réseau.',
@@ -787,14 +826,30 @@ const translations = {
     'cv.OuestTrailersExpEnvironmment':
       'Environnements: Gestion de stock, Logistique, Entrepôt, Windows',
 
-    'cv.eduTitle': 'Bachelor — Systèmes, Réseaux & Cloud',
-    'cv.eduText':
-      'Formation en alternance avec une expérience pratique en tant que technicien informatique junior.',
-    'cv.eduDates': "Ajouter le nom de l'établissement et les dates",
+    'cv.eduTitle1': 'Bachelor — Systèmes, Réseaux & Cloud',
+
+    'cv.eduTitle2': 'BTS SN — Informatique et Réseaux',
+
+    'cv.eduTitle3': 'Baccalauréat — Systèmes informatiques',
+
+    'cv.eduSubtitle1': 'Sup de Vinci: Octobre 2024 → Juin 2025',
+
+    'cv.eduSubtitle2': 'Saint Gab: Septembre 2020 → Juillet 2022',
+
+    'cv.eduSubtitle3': 'Saint Gab: Septembre 2018 → Juillet 2020',
+
+    'cv.eduText1':
+      'Formation en alternance avec une expérience pratique en tant que coordinateur projet informatique junior.',
+
+    'cv.eduText2':
+      'Formation continue avec une expérience pratique en tant que technicien informatique junior.',
+
+    'cv.eduText3': 'Baccalauréat français en systèmes informatiques.',
+
     'cv.downloadTitle': 'Télécharger mon CV',
     'cv.downloadText': 'Ajoutez votre CV à jour au format PDF pour le rendre disponible ici.',
     'cv.downloadButton': 'Télécharger le PDF ↗',
-    'cv.replace': 'Remplacez le fichier provisoire par votre propre PDF.',
+
     'cv.noticeTitle': 'Avant la mise en ligne',
     'cv.noticeText':
       "Complétez les noms des employeurs, les dates, les informations de formation et ajoutez votre CV PDF. Vérifiez l'exactitude des informations et leur pertinence pour une publication publique.",
