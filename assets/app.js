@@ -860,7 +860,7 @@ const translations = {
     'contact.heading': 'Une question<br>ou une opportunité ?',
     'contact.text': "N'hésitez pas à me contacter.",
     'contact.linkedin': 'Andrei NICOLAE',
-    'contact.projects': 'Découvrir mes projets',
+    'contact.projects': 'Découvrez mes projets',
     'contact.privacyTitle': 'Conseil de confidentialité',
     'contact.privacyText':
       'Ne publiez que les coordonnées que vous souhaitez rendre publiques. Une adresse e-mail professionnelle dédiée est une bonne option.',
