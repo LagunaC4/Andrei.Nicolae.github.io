@@ -478,7 +478,7 @@ const translations = {
     'hero.hello': 'Bonjour, je suis',
     'hero.lead':
       "Technicien support informatique junior, intéressé par l'administration systèmes, les infrastructures et les nouvelles technologies.",
-    'hero.ctaProjects': 'Découvrir mes projets',
+    'hero.ctaProjects': 'Découvrez mes projets',
     'hero.ctaCv': 'Consulter mon CV',
     'hero.location': 'France',
     'hero.focus': 'Support N1/N2 · Infrastructure',
