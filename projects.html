@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Projects | Andrei Nicolae</title>
+    <link href="assets/style.css" rel="stylesheet" />
+    <script defer="" src="assets/app.js"></script>
+  </head>
+
+  <body>
+    <div class="ambient ambient-one"></div>
+    <header class="site-header" style="position: sticky; top: 0; z-index: 1000">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"> AN </span>
+        <span>
+          ANDREI
+          <span class="accent"> . </span>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a data-i18n="nav.home" href="index.html"> Home </a>
+        <a data-i18n="nav.about" href="about.html"> About </a>
+        <a data-i18n="nav.skills" href="skills.html"> Skills </a>
+        <a class="active" data-i18n="nav.projects" href="projects.html"> Projects </a>
+        <a data-i18n="nav.cv" href="cv.html"> CV </a>
+        <a data-i18n="nav.contact" href="contact.html"> Contact </a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle">FR</button>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </header>
+
+    <main class="wrap page-main">
+      <div class="page-heading">
+        <span class="eyebrow" data-i18n="projects.1st.header"> 04 / WORK &amp; EXPERIMENTS </span>
+
+        <h1 data-i18n="projects.title">
+          Things I've
+          <span class="gradient-text"> built &amp; explored. </span>
+        </h1>
+
+        <p data-i18n="projects.subtitle">
+          A selection of technical and creative projects. More details can be added as each project
+          develops.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-visual infra">
+            <span class="visual-label"> INFRASTRUCTURE LAB </span>
+            <div class="server-stack">
+              <i> </i>
+              <i> </i>
+              <i> </i>
+            </div>
+            <div class="network-lines"></div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span>01 &middot; SYSTEMS &amp; NETWORKS</span>
+              <span class="project-status" data-i18n="projects.concept">
+                Study project
+              </span>
+            </div>
+
+            <h2 data-i18n="projects.cynaTitle">
+              Cyna &mdash; IT infrastructure modernisation
+            </h2>
+
+            <p data-i18n="projects.cynaDesc">
+              A fictional infrastructure modernisation project for a cybersecurity
+              company, covering secure access, virtualisation, monitoring,
+              resilience and cloud services.
+            </p>
+
+            <div class="skill-tags">
+              <span>Zero Trust</span>
+              <span>SIEM / EDR</span>
+              <span>Virtualisation</span>
+              <span>Cloud</span>
+            </div>
+
+            <p class="project-footnote" data-i18n="projects.cynaFoot">
+              Academic / fictional case study &middot; Architecture and technology research
+            </p>
+
+            <a href="project-cyna.html" class="project-link">
+              <span data-i18n="projects.viewProject">View project</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual racing">
+            <span class="visual-label"> ASSETTO CORSA </span>
+            <div class="track-shape"></div>
+            <div class="race-number">
+              TIME
+              <br />
+              ATTACK
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span> 02 &middot; SIM RACING </span>
+              <span class="project-status"> Video series </span>
+            </div>
+
+            <h2 data-i18n="projects.racingTitle">Le Mans Bugatti Circuit &mdash; Time Attack</h2>
+
+            <p data-i18n="projects.racingDesc">
+              A driving and video project featuring different cars lapping the Circuit Bugatti at Le
+              Mans in Assetto Corsa.
+            </p>
+
+            <div class="skill-tags">
+              <span> Assetto Corsa </span>
+              <span> Le Mans </span>
+              <span> Automotive </span>
+            </div>
+            <a
+              class="project-link text-link"
+              data-i18n="projects.racingFoot"
+              href="https://youtube.com/playlist?list=PLQJ1WsXAFm4o&si=4hJ9_MsQ2SgTb8fV"
+              target="_blank"
+            >
+              Link to my video series &middot;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card add-card">
+          <div class="add-symbol">＋</div>
+          <h2 data-i18n="projects.moreTitle">More projects coming</h2>
+
+          <!--
+          <p data-i18n="projects.moreDesc">
+            Use this space to document homelabs, scripts, network diagrams, troubleshooting
+            write-ups or new experiments.
+          </p>
+          -->
+
+          <a class="text-link" data-i18n="projects.suggest" href="contact.html">
+            Have a project idea? Get in touch &nearrow;
+          </a>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer wrap">
+      <span>
+        &copy;
+        <span id="year"> </span>
+        <a href="https://www.linkedin.com/in/andrei-nicolae-0500642b3/" target="_blank" rel="noreferrer">
+          Andrei Nicolae
+        </a>
+      </span>
+      <span data-i18n="footer.made"> Designed with curiosity &amp; code. </span>
+      <a data-i18n="footer.contact" href="contact.html"> Get in touch &nearrow; </a>
+    </footer>
+  </body>
+</html>

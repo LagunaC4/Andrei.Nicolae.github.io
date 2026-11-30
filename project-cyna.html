@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Detailed presentation of the Cyna IT infrastructure modernisation study project by Andrei Nicolae."
+    />
+
+    <title>Cyna — Infrastructure Modernisation | Andrei Nicolae</title>
+
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+
+  <body>
+    <!-- NAVIGATION -->
+    <header class="site-header" style="position: sticky; top: 0; z-index: 1000">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"> AN </span>
+        <span>
+          ANDREI
+          <span class="accent"> . </span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a data-i18n="nav.home" href="index.html"> Home </a>
+        <a data-i18n="nav.about" href="about.html"> About </a>
+        <a data-i18n="nav.skills" href="skills.html"> Skills </a>
+        <a class="active" data-i18n="nav.projects" href="projects.html"> Projects </a>
+        <a data-i18n="nav.cv" href="cv.html"> CV </a>
+        <a data-i18n="nav.contact" href="contact.html"> Contact </a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle">FR</button>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </header>
+
+    <main class="container project-detail">
+
+      <!-- PROJECT HERO -->
+      <section class="project-hero">
+        <a href="projects.html" class="back-link" style="display: block; margin-bottom: 1rem">
+          <span aria-hidden="true">&larr;</span>
+          <span data-i18n="cyna.back">Back to projects</span>
+        </a>
+
+        <span class="section-index" style="display: block"> 01 / SYSTEMS & NETWORKS </span>
+
+        <h1 data-i18n="cyna.pageTitle">Cyna — IT Infrastructure Modernisation</h1>
+
+        <p class="project-intro" data-i18n="cyna.introduction">
+          A fictional IT infrastructure modernisation project designed for a cybersecurity company
+          operating a Security Operations Centre and a SaaS platform.
+        </p>
+
+        <div class="skill-tags">
+          <span>Zero Trust</span>
+          <span>SIEM / EDR / XDR</span>
+          <span>Virtualisation</span>
+          <span>Cloud Computing</span>
+          <span>DevOps</span>
+        </div>
+
+        <p class="project-footnote" data-i18n="cyna.disclaimer">
+          Academic study project — Fictional company and proposed architecture.
+        </p>
+      </section>
+
+      <!-- PROJECT OVERVIEW -->
+      <section class="detail-section">
+        <span class="section-index">01.1 / OVERVIEW</span>
+
+        <h2 data-i18n="cyna.contextTitle">Project context</h2>
+
+        <p data-i18n="cyna.contextText">
+          Cyna is a fictional cybersecurity company specialising in security solutions, including
+          SOC services, EDR and XDR technologies, and a proprietary SaaS platform. The company
+          operates from Geneva and plans to establish a new branch in Paris.
+        </p>
+
+        <div class="detail-grid">
+          <article class="detail-card">
+            <span class="card-number">01</span>
+            <h3 data-i18n="cyna.contextCard1Title">Company growth</h3>
+            <p data-i18n="cyna.contextCard1Text">
+              Support approximately 200 employees across multiple locations.
+            </p>
+          </article>
+
+          <article class="detail-card">
+            <span class="card-number">02</span>
+            <h3 data-i18n="cyna.contextCard2Title">Continuous operations</h3>
+            <p data-i18n="cyna.contextCard2Text">
+              Maintain 24/7 SOC operations and reliable access to business applications.
+            </p>
+          </article>
+
+          <article class="detail-card">
+            <span class="card-number">03</span>
+            <h3 data-i18n="cyna.contextCard3Title">Infrastructure security</h3>
+            <p data-i18n="cyna.contextCard3Text">
+              Strengthen access control, monitoring, endpoint protection and resilience.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- OBJECTIVES -->
+      <section class="detail-section">
+        <span class="section-index">01.2 / OBJECTIVES</span>
+
+        <h2 data-i18n="cyna.objectivesTitle">Modernisation objectives</h2>
+
+        <p data-i18n="cyna.objectivesIntro">
+          The proposed architecture aims to improve security, scalability and operational
+          continuity.
+        </p>
+
+        <ul class="detail-list">
+          <li data-i18n="cyna.objective1">Implement a Zero Trust security model.</li>
+
+          <li data-i18n="cyna.objective2">Secure communications between Geneva and Paris.</li>
+
+          <li data-i18n="cyna.objective3">
+            Improve infrastructure monitoring and threat detection.
+          </li>
+
+          <li data-i18n="cyna.objective4">
+            Provide high availability and disaster recovery capabilities.
+          </li>
+
+          <li data-i18n="cyna.objective5">Support SaaS development and DevOps environments.</li>
+        </ul>
+      </section>
+
+      <!-- ARCHITECTURE -->
+      <section class="detail-section">
+        <span class="section-index">01.3 / ARCHITECTURE</span>
+
+        <h2 data-i18n="cyna.architectureTitle">Infrastructure architecture</h2>
+
+        <p data-i18n="cyna.architectureText">
+          The proposed infrastructure combines secure connectivity, centralised monitoring,
+          virtualisation and cloud services. Both locations are connected through secure access
+          technologies.
+        </p>
+
+        <div class="architecture-placeholder">
+          <div class="architecture-node">
+            <span>GENEVA</span>
+            <strong data-i18n="cyna.node1">Main infrastructure</strong>
+            <small>SOC · Servers · Applications</small>
+          </div>
+
+          <div class="architecture-connection">
+            <span>SECURE CONNECTION</span>
+            <span class="connection-line"></span>
+            <small>Zero Trust / SASE</small>
+          </div>
+
+          <div class="architecture-node">
+            <span>PARIS</span>
+            <strong data-i18n="cyna.node2">Branch office</strong>
+            <small>Users · Workstations · Network</small>
+          </div>
+
+          <div class="architecture-node cloud-node">
+            <span>CLOUD</span>
+            <strong data-i18n="cyna.node3">Cloud services</strong>
+            <small>SaaS · DevOps · CI/CD</small>
+          </div>
+        </div>
+
+        <p class="project-footnote" data-i18n="cyna.architectureNote">
+          Simplified conceptual representation of the proposed architecture.
+        </p>
+      </section>
+
+      <!-- CYBERSECURITY -->
+      <section class="detail-section">
+        <span class="section-index">01.4 / SECURITY</span>
+
+        <h2 data-i18n="cyna.securityTitle">Cybersecurity and Zero Trust</h2>
+
+        <p data-i18n="cyna.securityText">
+          Security is a central component of the proposed architecture. The objective is to
+          continuously verify identities, devices and access requests.
+        </p>
+
+        <div class="detail-grid">
+          <article class="detail-card">
+            <h3>Zero Trust</h3>
+            <p data-i18n="cyna.zeroTrustText">
+              Apply identity-based access policies and continuous verification.
+            </p>
+          </article>
+
+          <article class="detail-card">
+            <h3>SIEM</h3>
+            <p data-i18n="cyna.siemText">
+              Centralise security events and improve threat detection.
+            </p>
+          </article>
+
+          <article class="detail-card">
+            <h3>EDR / XDR</h3>
+            <p data-i18n="cyna.edrText">
+              Monitor endpoints, detect suspicious behaviour and support incident response.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- VIRTUALISATION AND CLOUD -->
+      <section class="detail-section">
+        <span class="section-index">01.5 / INFRASTRUCTURE</span>
+
+        <h2 data-i18n="cyna.virtualisationTitle">Virtualisation and cloud services</h2>
+
+        <p data-i18n="cyna.virtualisationText">
+          Virtualisation and cloud technologies provide flexibility, scalability and simplified
+          infrastructure management.
+        </p>
+
+        <div class="detail-grid">
+          <article class="detail-card">
+            <h3>Virtualisation</h3>
+            <p data-i18n="cyna.virtualisationCard">
+              VMware vSphere and Hyper-V for server virtualisation and resource management.
+            </p>
+          </article>
+
+          <article class="detail-card">
+            <h3>Cloud</h3>
+            <p data-i18n="cyna.cloudCard">
+              AWS, Microsoft Azure and Google Cloud for hosting and scalable services.
+            </p>
+          </article>
+
+          <article class="detail-card">
+            <h3>DevOps</h3>
+            <p data-i18n="cyna.devopsCard">
+              Kubernetes, CI/CD pipelines, Ansible and Prometheus for deployment and monitoring.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- TECHNOLOGIES -->
+      <section class="detail-section">
+        <span class="section-index">01.6 / TECHNOLOGIES</span>
+
+        <h2 data-i18n="cyna.technologiesTitle">Technologies researched</h2>
+
+        <div class="technology-groups">
+          <div class="technology-group">
+            <h3 data-i18n="cyna.technologySecurity">Cybersecurity</h3>
+            <div class="skill-tags">
+              <span>Zero Trust</span>
+              <span>Zscaler</span>
+              <span>Palo Alto Prisma Access</span>
+              <span>CrowdStrike Falcon</span>
+              <span>SentinelOne</span>
+              <span>Splunk</span>
+              <span>IBM QRadar</span>
+            </div>
+          </div>
+
+          <div class="technology-group">
+            <h3 data-i18n="cyna.technologyInfrastructure">Infrastructure</h3>
+            <div class="skill-tags">
+              <span>VMware vSphere</span>
+              <span>Hyper-V</span>
+              <span>Citrix</span>
+              <span>VMware Horizon</span>
+              <span>Cisco Meraki</span>
+              <span>SolarWinds</span>
+            </div>
+          </div>
+
+          <div class="technology-group">
+            <h3 data-i18n="cyna.technologyCloud">Cloud and automation</h3>
+            <div class="skill-tags">
+              <span>AWS</span>
+              <span>Microsoft Azure</span>
+              <span>Google Cloud</span>
+              <span>Kubernetes</span>
+              <span>Ansible</span>
+              <span>Prometheus</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONCLUSION -->
+      <section class="detail-section project-conclusion">
+        <span class="section-index">01.7 / CONCLUSION</span>
+
+        <h2 data-i18n="cyna.conclusionTitle">Skills and knowledge developed</h2>
+
+        <p data-i18n="cyna.conclusionText">
+          This study project provided an opportunity to research enterprise infrastructure design,
+          cybersecurity solutions, virtualisation, cloud services and high-availability concepts. It
+          also helped develop an understanding of how these technologies can work together within a
+          modern IT environment.
+        </p>
+      </section>
+
+      <!-- FOOTER NAVIGATION -->
+      <section class="project-navigation">
+        <a href="projects.html" class="project-link">
+          <span aria-hidden="true">&larr;</span>
+          <span data-i18n="cyna.back">Back to projects</span>
+        </a>
+
+        <a href="contact.html" class="project-link">
+          <span data-i18n="cyna.contact">Get in touch</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <span>
+        &copy;
+        <span id="year"> </span>
+        <a href="https://www.linkedin.com/in/andrei-nicolae-0500642b3/" target="_blank" rel="noreferrer">
+          Andrei Nicolae
+        </a>
+      </span>
+      <span data-i18n="footer.made"> Designed with curiosity &amp; code. </span>
+      <a data-i18n="footer.contact" href="contact.html"> Get in touch &nearrow; </a>
+    </footer>
+  </body>
+</html>

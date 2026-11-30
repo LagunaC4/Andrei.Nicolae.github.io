@@ -1,0 +1,4 @@
+# Generated and dependency folders
+node_modules/
+dist/
+coverage/
