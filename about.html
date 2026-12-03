@@ -20,34 +20,33 @@
       <nav class="nav">
         <a data-i18n="nav.home" href="index.html"> Home </a>
         <a class="active" data-i18n="nav.about" href="about.html"> About </a>
-        <a data-i18n="nav.skills" href="skills.html"> Skills </a>
         <a data-i18n="nav.projects" href="projects.html"> Projects </a>
-        <a data-i18n="nav.cv" href="cv.html"> CV </a>
-        <a data-i18n="nav.contact" href="contact.html"> Contact </a>
       </nav>
       <div class="header-actions">
         <button class="lang-toggle">FR</button>
         <button class="menu-toggle">☰</button>
       </div>
     </header>
+
     <main class="wrap page-main">
       <div class="page-heading">
-        <span class="eyebrow" data-i18n="about.1st.header" > 02 / ABOUT </span>
-        <h1 data-i18n="about.title">
+        <h1 data-i18n="about.title" style="text-align: center">
           A little
           <span class="gradient-text"> about me. </span>
         </h1>
-        <p data-i18n="about.subtitle">The person behind the keyboard.</p>
+        <h3 class="about h4" data-i18n="about.subtitle" style="text-align: center" >
+          The person behind the keyboard.
+        </h3>
       </div>
       <section class="about-layout">
         <div class="about-art">
           <div class="monogram">
-            A N
+            AN
             <span> </span>
           </div>
-          <div class="art-label">IT &middot; SYSTEMS &middot; NETWORKS</div>
         </div>
-        <div class="prose">
+
+        <div class="prose" style="text-align: center;">
           <h2 data-i18n="about.heading">Hello, I'm Andrei.</h2>
           <p data-i18n="about.p1">
             I have a background in IT support, with experience gained through an IT apprenticeship
@@ -63,7 +62,7 @@
             This website is my personal space to present my professional journey, share projects and
             keep track of what I learn.
           </p>
-          <div class="tag-row">
+          <div class="tag-row" style="justify-content: center; margin-top: 2rem">
             <span data-i18n="about.q1"> Curiosity </span>
             <span data-i18n="about.q2"> Problem solving </span>
             <span data-i18n="about.q3"> Continuous learning </span>
@@ -77,22 +76,30 @@
         </div>
       </section>
 
+      <div class="cv-download">
+          <div class="download-icon" style="text-align: center"></div>
+          <h3 data-i18n="cv.downloadTitle" style="text-align: center">Download my CV</h3>
+          <a style="text-align: center"
+            class="button primary full"
+            data-i18n="cv.downloadButton"
+            download=""
+            href="assets/Andrei-NICOLAE-CV.pdf"
+            >
+            Download PDF &nearrow;
+          </a>
+      </div>
+
       <div class="timeline-container">
         <!-- PROFESSIONAL EXPERIENCE -->
         <section class="timeline-section">
-          <span class="section-index">02.1 / EXPERIENCE</span>
-
           <h2 data-i18n="about.experienceTitle">Professional experience</h2>
-
           <div class="timeline">
             <!-- WESCO -->
             <div class="timeline-item">
               <span class="timeline-point"></span>
               <div>
                 <small data-i18n="about.wescoDate"> FEBRUARY 2026 — APRIL 2026 </small>
-
                 <h3 data-i18n="about.wescoTitle">IT Support — Wesco</h3>
-
                 <p data-i18n="about.wescoText">Cerizay / 79140 / France</p>
               </div>
             </div>
@@ -102,9 +109,7 @@
               <span class="timeline-point"></span>
               <div>
                 <small data-i18n="about.ismeDate"> SEPTEMBER 2024 — SEPTEMBER 2025 </small>
-
                 <h3 data-i18n="about.ismeTitle">IT Support & Administration — ISME Nantes</h3>
-
                 <p data-i18n="about.ismeText">Nantes / 44300 / France</p>
               </div>
             </div>
@@ -114,9 +119,7 @@
               <span class="timeline-point"></span>
               <div>
                 <small data-i18n="about.ouestDate"> JULY 2021 — SEPTEMBER 2021 </small>
-
                 <h3 data-i18n="about.ouestTitle">Warehouse Assistant — Ouest Trailers</h3>
-
                 <p data-i18n="about.ouestText">Saint-Laurent-sur-Sèvre / 85290 / France</p>
               </div>
             </div>
@@ -125,21 +128,16 @@
 
         <!-- EDUCATION -->
         <section class="timeline-section">
-          <span class="section-index">02.2 / EDUCATION</span>
-
           <h2 data-i18n="about.educationTitle">Education</h2>
-
           <div class="timeline">
             <!-- BACHELOR -->
             <div class="timeline-item">
               <span class="timeline-point"></span>
               <div>
                 <small data-i18n="about.bachelorDate"> OCTOBER 2024 — JUNE 2025 </small>
-
                 <h3 data-i18n="about.bachelorTitle">
                   Bachelor's Degree — Systems, Networks & Cloud
                 </h3>
-
                 <p data-i18n="about.bachelorText">Sup de Vinci Nantes — IT Project Coordinator.</p>
               </div>
             </div>
@@ -149,9 +147,7 @@
               <span class="timeline-point"></span>
               <div>
                 <small data-i18n="about.btsDate"> SEPTEMBER 2020 — JULY 2022 </small>
-
                 <h3 data-i18n="about.btsTitle">HND — IT & Networks</h3>
-
                 <p data-i18n="about.btsText">Saint Gab' / Saint Laurent-sur-Sèvre / France</p>
               </div>
             </div>
@@ -161,20 +157,416 @@
               <span class="timeline-point"></span>
               <div>
                 <small data-i18n="about.bacDate"> JULY 2020 </small>
-
                 <h3 data-i18n="about.bacTitle">French Baccalaureate — Computer Systems</h3>
-
                 <p data-i18n="about.bacText">Saint Gab' / Saint Laurent-sur-Sèvre / France</p>
               </div>
             </div>
           </div>
         </section>
       </div>
-    </main>
+
+      <hr style="margin-top: 3rem" color="#d1ab48" />
+
+      <section class="skills-section" style="margin-top: 3rem">
+        <div class="page-heading">
+
+          <h1 data-i18n="skills.title" style="text-align: center">
+            My technical
+            <span class="gradient-text"> toolkit. </span>
+          </h1>
+
+          <h4 data-i18n="skills.subtitle" style="text-align: center">
+            Technologies and areas I have worked with or explored.
+          </h4>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-panel" style="text-align: center">
+            <img
+              class="panel-icon"
+              src="assets/SVG/operating-systems.svg"
+              alt=""
+              style="width: 69px; height: 69px; margin-inline: auto"
+            />
+            <h2 data-i18n="skills.os">Operating systems</h2>
+            <p data-i18n="skills.osDesc">Workstation, server environments and mobile platforms.</p>
+            <div class="skill-tags" style="justify-content: center">
+              <span> Windows </span>
+              <span> Windows Server </span>
+              <span> Linux </span>
+              <span> macOS </span>
+              <span> Android </span>
+              <span> iOS </span>
+            </div>
+          </article>
+
+          <article class="skill-panel" style="text-align: center">
+            <img
+              class="panel-icon"
+              src="assets/SVG/it-administration.svg"
+              alt=""
+              style="width: 69px; height: 69px; margin-inline: auto"
+            />
+            <h2 data-i18n="skills.admin">IT administration</h2>
+            <p data-i18n="skills.adminDesc">Identity, collaboration and service management.</p>
+            <div class="skill-tags" style="justify-content: center">
+              <span> Active Directory </span>
+              <span> Microsoft 365 </span>
+              <span> Exchange Online </span>
+              <span> Google Workspace </span>
+              <span> GLPI </span>
+            </div>
+          </article>
+
+          <article class="skill-panel" style="text-align: center">
+            <img
+              class="panel-icon"
+              src="assets/SVG/virtualisation.svg"
+              alt=""
+              style="width: 69px; height: 69px; margin-inline: auto"
+            />
+            <h2 data-i18n="skills.virtual">Virtualisation</h2>
+            <p data-i18n="skills.virtualDesc">Virtual machine and hypervisor environments.</p>
+            <div class="skill-tags" style="justify-content: center">
+              <span> Proxmox </span>
+              <span> VMware </span>
+              <span> Oracle VirtualBox </span>
+              <span> Hyper-V </span>
+            </div>
+          </article>
+
+          <article class="skill-panel" style="text-align: center">
+            <img
+              class="panel-icon"
+              src="assets/SVG/cloud-platforms.svg"
+              alt=""
+              style="width: 69px; height: 69px; margin-inline: auto"
+            />
+            <h2 data-i18n="skills.cloud">Cloud platforms</h2>
+            <p data-i18n="skills.cloudDesc">
+              Cloud ecosystems explored during training and projects.
+            </p>
+            <div class="skill-tags" style="justify-content: center">
+              <span> Amazon Web Services </span>
+              <span> Microsoft Azure </span>
+              <span> Google Cloud </span>
+            </div>
+          </article>
+
+          <article class="skill-panel" style="text-align: center">
+            <img
+              class="panel-icon"
+              src="assets/SVG/user-support.svg"
+              alt=""
+              style="width: 69px; height: 69px; margin-inline: auto"
+            />
+            <h2 data-i18n="skills.support">User support</h2>
+            <p data-i18n="skills.supportDesc">Day-to-day support and troubleshooting.</p>
+            <div class="skill-tags" style="justify-content: center">
+              <span data-i18n="skill.User.Support.1"> Support N1 / N2 </span>
+              <span data-i18n="skill.User.Support.2"> Incident diagnosis </span>
+              <span data-i18n="skill.User.Support.3"> Multisite support </span>
+              <span data-i18n="skill.User.Support.4"> Documentation </span>
+            </div>
+          </article>
+
+          <article class="skill-panel" style="text-align: center">
+            <img
+              class="panel-icon"
+              src="assets/SVG/hardware.svg"
+              alt=""
+              style="width: 69px; height: 69px; margin-inline: auto"
+            />
+            <h2 data-i18n="skills.hardware">Hardware</h2>
+            <p data-i18n="skills.hardwareDesc">Workstation lifecycle and technical operations.</p>
+            <div class="skill-tags" style="justify-content: center">
+              <span data-i18n="skill.hardware.1"> Deployment </span>
+              <span data-i18n="skill.hardware.2"> Configuration </span>
+              <span data-i18n="skill.hardware.3"> Maintenance </span>
+              <span data-i18n="skill.hardware.4"> Repair </span>
+            </div>
+          </article>
+        </div>
+
+        <p class="note-line" data-i18n="skills.note" style="text-align: center; margin-top: 2rem">
+          This list reflects technologies I have used, studied or explored. It is not a
+          certification list.
+        </p>
+      </section>
+
+      <hr style="margin-top: 3rem" color="#d1ab48" />
+
+    <section class="skills-section" style="margin-top: 3rem">
+      <div class="page-heading" style="text-align: center;">
+        <h1 data-i18n="cv.title">
+          My professional
+          <span class="gradient-text">experiences in detail.</span>
+        </h1>
+      </div>
+
+      <section class="cv-layout" style="text-align: center;" >
+        <div class="cv-main">
+          <div class="cv-block">
+            <h2 data-i18n="cv.profileTitle">IT support &amp; systems</h2>
+            <p data-i18n="cv.profile">
+              Junior IT support technician with experience in user assistance and day-to-day IT
+              operations. Familiar with Windows environments, Microsoft 365, identity management,
+              virtualisation and cloud platforms. Interested in developing further in systems and
+              network administration.
+            </p>
+          </div>
+
+          <div class="cv-block-panel">
+            <h2 data-i18n="cv.WescoExpTitle1">IT Assistant</h2>
+            <h3 data-i18n="cv.WescoExpSubtitle1">
+              WESCO:Fevrier 2026 — Avril 2026
+            </h3>
+
+            <ul>
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.WescoExpListHeader1">User support and technical assistance</p  >
+              <span data-i18n="cv.WescoExpListHeader1Text1" style="display: block"></span>
+              <span data-i18n="cv.WescoExpListHeader1Text2" style="display: block"></span>
+              <span data-i18n="cv.WescoExpListHeader1Text3" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.WescoExpListHeader2">Incident diagnosis and resolution</p>
+              <span data-i18n="cv.WescoExpListHeader2Text" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.WescoExpListHeader3">Workstation configuration</p>
+              <span data-i18n="cv.WescoExpListHeader3Text1" style="display: block"></span>
+              <span data-i18n="cv.WescoExpListHeader3Text2" style="display: block"></span>
+              <span data-i18n="cv.WescoExpListHeader3Text3" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.WescoExpListHeader4">Deployment and maintenance</p>
+              <span data-i18n="cv.WescoExpListHeader4Text1" style="display: block"></span>
+              <span data-i18n="cv.WescoExpListHeader4Text2" style="display: block"></span>
+              <span data-i18n="cv.WescoExpListHeader4Text3" style="display: block"></span>
+              <span data-i18n="cv.WescoExpListHeader4Text4" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.WescoExpListHeader5">Documentation</p>
+              <span data-i18n="cv.WescoExpListHeader5Text" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <small data-i18n="cv.WescoExpEnvironmment" style="color: #fff"> Environment: </small>
+            </ul>
+          </div>
+
+          <div class="cv-block-panel">
+            <h2 data-i18n="cv.ISMEExpTitle1">IT Assistant</h2>
+            <h3 data-i18n="cv.ISMEExpSubtitle1" style="color: #fff">
+              ISME Nantes: Septembre 2024 — Septembre 2025
+            </h3>
+
+            <ul>
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.ISMEExpListHeader1">User support and technical assistance</p>
+              <span data-i18n="cv.ISMEExpListHeader1Text1" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader1Text2" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader1Text3" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader1Text4" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader1Text5" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.ISMEExpListHeader2">Incident diagnosis and resolution</p>
+              <span data-i18n="cv.ISMEExpListHeader2Text1" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader2Text2" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader2Text3" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader2Text4" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader2Text5" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader2Text6" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader2Text7" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.ISMEExpListHeader3">Workstation configuration</p>
+              <span data-i18n="cv.ISMEExpListHeader3Text1" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader3Text2" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader3Text3" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader3Text4" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader3Text5" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.ISMEExpListHeader4">Deployment and maintenance</p>
+              <span data-i18n="cv.ISMEExpListHeader4Text1" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text2" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text3" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text4" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text5" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text6" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text7" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text8" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text9" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text10" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text11" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text12" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text13" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text14" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text15" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text16" style="display: block"></span>
+              <span data-i18n="cv.ISMEExpListHeader4Text17" style="display: block"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.ISMEExpListHeader5">Documentation</p>
+              <span data-i18n="cv.ISMEExpListHeader5Text1"></span>
+              <span data-i18n="cv.ISMEExpListHeader5Text2"></span>
+              <span data-i18n="cv.ISMEExpListHeader5Text3"></span>
+              <span data-i18n="cv.ISMEExpListHeader5Text4"></span>
+              <span data-i18n="cv.ISMEExpListHeader5Text5"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.ISMEExpListHeader6">
+                Mise en place et paramétrage Active Directory
+              </p>
+              <span data-i18n="cv.ISMEExpListHeader6Text1"></span>
+              <span data-i18n="cv.ISMEExpListHeader6Text2"></span>
+              <span data-i18n="cv.ISMEExpListHeader6Text3"></span>
+              <span data-i18n="cv.ISMEExpListHeader6Text4"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+
+              <p data-i18n="cv.ISMEExpListHeader7">Mise en place et paramétrage Microsoft 365</p>
+              <span data-i18n="cv.ISMEExpListHeader7Text1"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text2"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text3"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text4"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text5"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text6"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text7"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text8"></span>
+              <span data-i18n="cv.ISMEExpListHeader7Text9"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+              <small data-i18n="cv.ISMEExpEnvironmment" style="color: #fff"> Environment: </small>
+            </ul>
+          </div>
+
+          <div class="cv-block-panel">
+            <h2 data-i18n="cv.OuestTrailersExpTitle1">IT Assistant</h2>
+            <h3 data-i18n="cv.OuestTrailersExpSubtitle1" style="color: #fff">
+              Ouest Trailers: July 2021 → September 2021
+            </h3>
+
+            <ul>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+              <p data-i18n="cv.OuestTrailersExpListHeader1">
+                User support and technical assistance
+              </p>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text1"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text2"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text3"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text4"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text5"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text6"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text7"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text8"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text9"></span>
+              <span data-i18n="cv.OuestTrailersExpListHeader1Text10"></span>
+
+              <hr style="margin-top: 1rem" color="#d1ab48" />
+              <small data-i18n="cv.OuestTrailersExpEnvironmment" style="color: #fff">
+                Environment:
+              </small>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <hr style="margin-top: 3rem" color="#d1ab48" />
+
+      <section class="skills-section" style="margin-top: 3rem">
+        <div class="page-heading" style="text-align: center;">
+          <h1 data-i18n="contact.title">
+            Let's start a
+           <span class="gradient-text"> conversation. </span>
+          </h1>
+          <h4 data-i18n="contact.subtitle">
+           For professional opportunities, project discussions or simply to connect.
+          </h4>
+        </div>
+        <section class="contact-panel">
+          <div>
+            <span class="section-index"> SAY HELLO </span>
+            <h2 data-i18n="contact.heading">
+              Have a question
+              <br />
+              or an opportunity?
+            </h2>
+           <p data-i18n="contact.text">Feel free to reach out.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:andreinicolae1004@gmail.com">
+              <img
+                class="panel-icon"
+                src="assets/SVG/email.svg"
+                alt=""
+                style="width: 34px; height: 34px; margin-inline: 6px"
+               />
+              <div>
+                <small> EMAIL </small>
+                <strong> andreinicolae1004@gmail.com </strong>
+              </div>
+              <b> &nearrow; </b>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/andrei-nicolae-0500642b3/"
+              rel="noreferrer"
+              target="_blank"
+            >
+            <img
+              class="panel-icon"
+              src="assets/SVG/linkedin.svg"
+              alt=""
+              style="width: 34px; height: 34px; margin-inline: 6px"
+            />
+              <div>
+                <small> LINKEDIN </small>
+                <strong data-i18n="contact.linkedin"> </strong>
+              </div>
+              <b> &nearrow; </b>
+            </a>
+            <a href="projects.html">
+              <img
+                class="panel-icon"
+                src="assets/SVG/projects.svg"
+                alt=""
+                style="width: 34px; height: 34px; margin-inline: 6px"
+            />
+              <div>
+                <small data-i18n="contact.projects-title"> Projects </small>
+                <strong data-i18n="contact.projects-text"> Explore my projects </strong>
+              </div>
+              <b> &nearrow; </b>
+            </a>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
     <footer class="site-footer wrap">
       <span>
         &copy;
-        <a href="https://www.linkedin.com/in/andrei-nicolae-0500642b3/" target="_blank" rel="noreferrer">
+        <a
+          href="https://www.linkedin.com/in/andrei-nicolae-0500642b3/"
+          target="_blank"
+          rel="noreferrer"
+        >
           Andrei Nicolae
         </a>
       </span>

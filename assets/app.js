@@ -66,7 +66,7 @@ const translations = {
     'about.experience': 'IT Assistant',
     'about.experienceText': 'User support, incident resolution and day-to-day IT operations.',
 
-    'about.1st.header': '02 / ABOUT',
+    'about.1st.header': 'ABOUT',
 
     'skills.title': 'My technical <span class="gradient-text">toolkit.</span>',
     'skills.subtitle': 'Technologies and areas I have worked with or explored.',
@@ -95,7 +95,7 @@ const translations = {
     'skill.hardware.3': 'Maintenance',
     'skill.hardware.4': 'Repair',
 
-    'skills.1st.header': '03 / SKILLS',
+    'skills.1st.header': 'SKILLS',
 
     'projects.title': 'Things I\'ve <span class="gradient-text">built & explored.</span>',
     'projects.subtitle': 'A selection of technical, creative and personal projects.',
@@ -117,7 +117,7 @@ const translations = {
 
     'projects.viewProject': 'View project',
 
-    'cv.title': 'My professional <span class="gradient-text">profile.</span>',
+    'cv.title': 'My professional <span class="gradient-text">experiences in detail.</span>',
     'cv.subtitle': 'A snapshot of my experience and technical background.',
     'cv.profileTitle': 'IT support & systems',
     'cv.profile':
@@ -168,9 +168,9 @@ const translations = {
     'cv.ISMEExpSubtitle1': 'ISME Nantes: September 2024 → September 2025',
 
     'cv.ISMEExpListHeader1':
-      'Providing Level 1 / Level 2 technical support to users across multiple sites:',
+      'Level 1 / Level 2 technical support:',
 
-    'cv.ISMEExpListHeader2': 'Administration of Windows and Windows Server environments:',
+    'cv.ISMEExpListHeader2': 'Windows and Windows Server environments:',
 
     'cv.ISMEExpListHeader3':
       'User account management (Microsoft Exchange Online, Microsoft 365, Active Directory, GLPI):',
@@ -215,10 +215,10 @@ const translations = {
     'cv.ISMEExpListHeader3Text1': 'Creation, modification, and removal of user accounts.',
 
     'cv.ISMEExpListHeader3Text2':
-      'Management of rights, groups, and access via Active Directory and Microsoft 365.',
+      'Rights, groups, and access management via Active Directory and Microsoft 365.',
 
     'cv.ISMEExpListHeader3Text3':
-      ' Administration des comptes et services Microsoft 365 / Exchange Online.',
+      'User accounts and access permissions management via Microsoft 365 & Exchange Online.',
 
     'cv.ISMEExpListHeader3Text4': 'Management of users and requests via GLPI.',
 
@@ -358,7 +358,7 @@ const translations = {
 
     'cv.downloadTitle': 'Download my CV',
    // 'cv.downloadText': 'Add your latest CV as a PDF to make it available here.',
-    'cv.downloadButton': 'Download PDF ↗',
+    'cv.downloadButton': 'Download',
 
 
     // 'cv.noticeTitle': 'Before publishing',
@@ -370,7 +370,8 @@ const translations = {
     'contact.heading': 'Have a question<br>or an opportunity?',
     'contact.text': 'Feel free to reach out.',
     'contact.linkedin': 'Andrei NICOLAE',
-    'contact.projects': 'Explore my projects',
+    'contact.projects-title': 'PROJECTS',
+    'contact.projects-text': 'Explore my projects',
     'contact.privacyTitle': 'Privacy tip',
     'contact.privacyText':
       'Only publish contact information you want to make public. A dedicated professional email address is a good option.',
@@ -536,7 +537,7 @@ const translations = {
     'about.experienceText':
       "Support utilisateurs, résolution d'incidents et activités informatiques quotidiennes.",
 
-    'about.1st.header': '02 / À PROPOS',
+    'about.1st.header': 'À PROPOS',
 
     'skills.title': 'Ma boîte à outils <span class="gradient-text">technique.</span>',
     'skills.subtitle': "Technologies et domaines sur lesquels j'ai travaillé ou que j'ai explorés.",
@@ -555,7 +556,7 @@ const translations = {
     'skills.note':
       "Cette liste regroupe les technologies et pratiques que j'avais utilisées, étudiées ou explorées. Elle ne constitue pas une liste de certifications.",
 
-    'skills.1st.header': '03 / COMPÉTENCES',
+    'skills.1st.header': 'COMPÉTENCES',
 
     'skill.User.Support.1': 'Support N1 / N2',
     'skill.User.Support.2': "Diagnostic d'incidents",
@@ -587,7 +588,7 @@ const translations = {
 
     'projects.viewProject': 'Voir le projet',
 
-    'cv.title': 'Mon profil <span class="gradient-text">professionnel.</span>',
+    'cv.title': 'Mes expériences <span class="gradient-text">professionnelles détaillées.</span>',
 
     'cv.subtitle': 'Un aperçu de mon expérience et de mes compétences techniques.',
 
@@ -645,9 +646,9 @@ const translations = {
     'cv.ISMEExpSubtitle1': 'ISME Nantes: Septembre 2024 → Septembre 2025',
 
     'cv.ISMEExpListHeader1':
-      'Interventions multisite assurant un support technique N1 / N2 aux utilisateurs :',
+      'Support technique N1 / N2:',
 
-    'cv.ISMEExpListHeader2': "Administration d'environnements Windows & Windows Server :",
+    'cv.ISMEExpListHeader2': "Environnements Windows & Windows Server :",
 
     'cv.ISMEExpListHeader3':
       'Gestion de comptes utilisateurs (Microsoft Exchange Online, Microsoft 365, Active Directory, GLPI) :',
@@ -697,7 +698,7 @@ const translations = {
       'Gestion des droits, groupes et accès via Active Directory et Microsoft 365.',
 
     'cv.ISMEExpListHeader3Text3':
-      ' Administration des comptes et services Microsoft 365 / Exchange Online.',
+      ' Administration des comptes et services Microsoft 365 & Exchange Online.',
 
     'cv.ISMEExpListHeader3Text4': 'Gestion des utilisateurs et demandes via GLPI.',
 
@@ -848,7 +849,7 @@ const translations = {
 
     'cv.downloadTitle': 'Télécharger mon CV',
     'cv.downloadText': 'Ajoutez votre CV à jour au format PDF pour le rendre disponible ici.',
-    'cv.downloadButton': 'Télécharger le PDF ↗',
+    'cv.downloadButton': 'Télécharger',
 
     'cv.noticeTitle': 'Avant la mise en ligne',
     'cv.noticeText':
@@ -860,7 +861,8 @@ const translations = {
     'contact.heading': 'Une question<br>ou une opportunité ?',
     'contact.text': "N'hésitez pas à me contacter.",
     'contact.linkedin': 'Andrei NICOLAE',
-    'contact.projects': 'Découvrez mes projets',
+    'contact.projects-title': 'PROJETS',
+    'contact.projects-text': 'Découvrez mes projets',
     'contact.privacyTitle': 'Conseil de confidentialité',
     'contact.privacyText':
       'Ne publiez que les coordonnées que vous souhaitez rendre publiques. Une adresse e-mail professionnelle dédiée est une bonne option.',

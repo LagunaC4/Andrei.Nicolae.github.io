@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Email</title><desc id="desc">Orange and yellow outlined envelope icon.</desc>
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a00"/><stop offset=".55" stop-color="#ff9d00"/><stop offset="1" stop-color="#ffd52a"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#24242b"/><stop offset="1" stop-color="#111318"/></linearGradient>
+  </defs>
+  <rect x="13" y="27" width="102" height="74" rx="13" fill="url(#panel)" stroke="url(#warm)" stroke-width="5"/>
+  <path d="M18 37 64 72 110 37" fill="none" stroke="url(#warm)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m18 91 33-27M110 91 77 64" fill="none" stroke="#ffb51b" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+  <path d="M25 92h78" stroke="#ff6a00" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+</svg>
